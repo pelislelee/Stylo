@@ -21,7 +21,7 @@ import streamlit as st
 # CONFIGURATION
 # ================================================================
 
-MOBILE_APP_URL = "#download"
+MOBILE_APP_URL = "https://claude.ai/artifact/DvFPk1VXpwqAnYPZMJWiuN#page-dcb81aee8d83"
 
 ASSETS = Path(__file__).parent / "images"
 
